@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá, eu sou a Lavínia 👋
 
-<!--
-**LavKeiller/LavKeiller** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas na FATEC e técnica em
+Desenvolvimento de Sistemas pela ETEC. Estou em busca de estágio na área de
+tecnologia, principalmente em funções que unem análise, suporte e
+desenvolvimento.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias
+- **Linguagens:** [ex.: Python, JavaScript]
+- **Banco de dados:** [ex.: SQL, MySQL]
+- **Ferramentas:** Git, GitHub, [outras]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projetos em destaque
+
+
+## 📫 Contato
+- LinkedIn: [link]
+- E-mail: lavkeiller@gmail.com
