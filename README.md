@@ -6,13 +6,13 @@ tecnologia, principalmente em funções que unem análise, suporte e
 desenvolvimento.
 
 ## 🛠️ Tecnologias
-- **Linguagens:** [ex.: Python, JavaScript]
-- **Banco de dados:** [ex.: SQL, MySQL]
-- **Ferramentas:** Git, GitHub, [outras]
+- **Linguagens:** Python, JavaScript, Java
+- **Banco de dados:** SQL, MySQL, NoSQL
+- **Ferramentas:** Git, GitHub
 
 ## 📂 Projetos em destaque
 
 
 ## 📫 Contato
-- LinkedIn: [link]
+- LinkedIn: https://www.linkedin.com/in/lav%C3%ADnia-keiller-35a6433a5/
 - E-mail: lavkeiller@gmail.com
